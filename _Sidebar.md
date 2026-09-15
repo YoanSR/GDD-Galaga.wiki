@@ -1,6 +1,6 @@
 <img width="256" height="144" alt="image" src="https://github.com/user-attachments/assets/aa9fa5d2-6b49-464a-97a9-2b2c4b8660be" />
 
-[Aperçu](https://github.com/YoanSR/GDD-Galaga/wiki/3.-Aper%C3%A7u)
+[# Aperçu](https://github.com/YoanSR/GDD-Galaga/wiki/3.-Aper%C3%A7u)
 
 [Gameplay](https://github.com/YoanSR/GDD-Galaga/wiki/4.-Gameplay)
 
