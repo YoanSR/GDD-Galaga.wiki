@@ -8,6 +8,10 @@
 * [Histoire du jeu](https://github.com/YoanSR/GDD-Galaga/wiki/3.-Aper%C3%A7u#histoire-du-jeu)
 
 ## [Gameplay](https://github.com/YoanSR/GDD-Galaga/wiki/4.-Gameplay)
+* [Déroulement des manches](https://github.com/YoanSR/GDD-Galaga/wiki/4.-Gameplay#d%C3%A9roulement-des-manches)
+* [Interaction avec les ennemis](https://github.com/YoanSR/GDD-Galaga/wiki/4.-Gameplay#interaction-avec-les-ennemis)
+* [Structure des niveaux](https://github.com/YoanSR/GDD-Galaga/wiki/4.-Gameplay#structure-des-niveaux)
+* [Modes de jeu](https://github.com/YoanSR/GDD-Galaga/wiki/4.-Gameplay#modes-de-jeu)
 
 ## [Scoring](https://github.com/YoanSR/GDD-Galaga/wiki/5.-Scoring)
 
@@ -15,6 +19,18 @@
 
 ## [Personnages](https://github.com/YoanSR/GDD-Galaga/wiki/7.-Personnages)
 
+* [Joueur](https://github.com/YoanSR/GDD-Galaga/wiki/7.-Personnages#joueur)
+
+* [Ennemis](https://github.com/YoanSR/GDD-Galaga/wiki/7.-Personnages#ennemis)
+
+* [Ennemis transformés](https://github.com/YoanSR/GDD-Galaga/wiki/7.-Personnages#ennemis-transform%C3%A9s)
+
+* [Ennemis de challenges](https://github.com/YoanSR/GDD-Galaga/wiki/7.-Personnages#ennemis-de-challenges)
+
 ## [Interface Joueur](https://github.com/YoanSR/GDD-Galaga/wiki/8.-Interface-Joueur)
 
 ## [Sons et Musiques](https://github.com/YoanSR/GDD-Galaga/wiki/9.-Sons-et-Musique)
+* [Effets sonores](https://github.com/YoanSR/GDD-Galaga/wiki/9.-Sons-et-Musique#effet-sonores)
+
+* [Musiques](https://github.com/YoanSR/GDD-Galaga/wiki/9.-Sons-et-Musique#musiques)
+
