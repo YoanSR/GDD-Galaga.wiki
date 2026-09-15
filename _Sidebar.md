@@ -15,6 +15,9 @@
 
 ## [Scoring](https://github.com/YoanSR/GDD-Galaga/wiki/5.-Scoring)
 
+* [Galaga](https://github.com/YoanSR/GDD-Galaga/wiki/5.-Scoring#galaga)
+* [Boss d'escadron](https://github.com/YoanSR/GDD-Galaga/wiki/5.-Scoring#boss-descadron)
+
 ## [Contrôles](https://github.com/YoanSR/GDD-Galaga/wiki/6.-Contr%C3%B4les)
 
 ## [Personnages](https://github.com/YoanSR/GDD-Galaga/wiki/7.-Personnages)
