@@ -1,13 +1,22 @@
 # Sons et Musiques
 
+* Pour correspondre aux limitations techniques de l'arcade, les sons et musiques du jeu sont en 8bits. Cela réduit donc la qualité sonores des audios utilisés.
+
 ## Effet sonores 
 
-Des effets sonores minimaux dans le jeu pour s’adapter au format de l’arcade. 
 Les effets sonores correspondant au action sont : 
 
-* Le tir laser 
-* Les bruits de destructions des ennemis 
-* La mélodies d’introduction
-* Le bruit quand le player se fait capturer
-* Le bruit de fond d’un stage normal
-* Le bruit de fond d’un stage bonus
+* Tir laser 
+* Mort
+* Obtention de vie
+* Attaque d'un ennemi
+* Capture du Galaga
+* Mort d'ennemi 
+* Sons d'ambiance
+
+## Musiques 
+
+* Mélodies d’introduction
+* Personnage capturé/sauvé
+
+
