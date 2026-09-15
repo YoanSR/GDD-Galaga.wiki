@@ -20,17 +20,13 @@
 ## [Personnages](https://github.com/YoanSR/GDD-Galaga/wiki/7.-Personnages)
 
 * [Joueur](https://github.com/YoanSR/GDD-Galaga/wiki/7.-Personnages#joueur)
-
 * [Ennemis](https://github.com/YoanSR/GDD-Galaga/wiki/7.-Personnages#ennemis)
-
 * [Ennemis transformés](https://github.com/YoanSR/GDD-Galaga/wiki/7.-Personnages#ennemis-transform%C3%A9s)
-
 * [Ennemis de challenges](https://github.com/YoanSR/GDD-Galaga/wiki/7.-Personnages#ennemis-de-challenges)
 
 ## [Interface Joueur](https://github.com/YoanSR/GDD-Galaga/wiki/8.-Interface-Joueur)
 
 ## [Sons et Musiques](https://github.com/YoanSR/GDD-Galaga/wiki/9.-Sons-et-Musique)
 * [Effets sonores](https://github.com/YoanSR/GDD-Galaga/wiki/9.-Sons-et-Musique#effet-sonores)
-
 * [Musiques](https://github.com/YoanSR/GDD-Galaga/wiki/9.-Sons-et-Musique#musiques)
 
