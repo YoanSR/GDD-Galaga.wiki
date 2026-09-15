@@ -2,3 +2,32 @@
 
 # Shoot 'em up, de Namco 
 1981 
+
+## **Aperçu** 
+
+* **Contexte** 
+
+* **Genre**
+
+* **Console**
+
+
+## **Gameplay**
+
+* **Déroulement des manches**
+
+* **Interaction avec les ennemis**
+
+* **Structure des niveaux**
+
+* **Modes de jeu**
+
+## **Scoring**
+
+## **Contrôles**
+
+## **Personnages**
+
+## **Interface Joueur**
+
+## **Sons et Musiques
